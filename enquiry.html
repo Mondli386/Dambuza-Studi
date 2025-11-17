@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- SEO -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Send an enquiry to Autocare Services Polokwane. Ask about prices, availability or becoming a customer. Fast and friendly responses guaranteed.">
+  <meta name="keywords" content="Autocare enquiry, service enquiry, car service quote, automotive pricing, Polokwane mechanics">
+  <meta name="author" content="Dambuza Rikhotso">
+
+  <meta property="og:title" content="Enquiry | Autocare Services Polokwane">
+  <meta property="og:description" content="Submit an enquiry to Autocare Services Polokwane for service pricing, availability and support.">
+
+  <title>Enquiry | Autocare Services Polokwane</title>
+
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(90deg, #1E88E5, #1565C0);
+      padding: 1rem;
+      text-align: center;
+      color: #fff;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    nav {
+      background: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 10px;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 10px 16px;
+      border-radius: 4px;
+      transition: 0.3s;
+    }
+
+    nav a:hover,
+    .active {
+      background: #1E88E5;
+      transform: scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero {
+      background-image: url('images/workshop-banner.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 260px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      color: #fff;
+      text-align: center;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero h1 {
+      position: relative;
+      z-index: 1;
+      font-size: 2.2rem;
+      animation: fadeIn 1.2s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Main */
+    main {
+      padding: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    main p {
+      text-align: center;
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    form {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      max-width: 700px;
+      margin: auto;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 18px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      transition: 0.3s;
+    }
+
+    input:focus, textarea:focus, select:focus {
+      border-color: #1E88E5;
+      box-shadow: 0 0 5px rgba(30,136,229,0.3);
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background: #1E88E5;
+      color: white;
+      font-size: 1rem;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #1565C0;
+      transform: scale(1.05);
+    }
+
+    .response-box {
+      margin-top: 20px;
+      background: #e3f2fd;
+      padding: 15px;
+      border-left: 4px solid #1E88E5;
+      border-radius: 6px;
+      display: none;
+    }
+
+    .error {
+      color: red;
+      margin-bottom: 10px;
+      font-size: 0.9rem;
+    }
+
+    footer {
+      margin-top: 40px;
+      background: linear-gradient(90deg, #1E88E5, #1565C0);
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+    }
+
+    @media (max-width: 768px) {
+      nav { flex-direction: column; }
+      .hero { height: 180px; }
+      .hero h1 { font-size: 1.7rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Service Enquiry</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="enquiry.html" class="active">Enquiry</a>
+</nav>
+
+<section class="hero">
+  <h1>Request a Quote or Check Availability</h1>
+</section>
+
+<main>
+
+  <p>Fill out the form below to enquire about costs, availability or becoming a customer.  
+     You will receive an instant response after submitting.</p>
+
+  <form id="enquiryForm">
+
+    <div id="errorBox" class="error"></div>
+
+    <label>Your Full Name</label>
+    <input type="text" id="name" required minlength="2">
+
+    <label>Email Address</label>
+    <input type="email" id="email" required>
+
+    <label>Type of Enquiry</label>
+    <select id="service" required>
+      <option value="Diagnostics">Diagnostics</option>
+      <option value="Tyre Replacement">Tyre Replacement</option>
+      <option value="Engine Repairs">Engine Repairs</option>
+      <option value="Routine Servicing">Routine Servicing</option>
+    </select>
+
+    <label>Your Message</label>
+    <textarea id="message" rows="5" required minlength="10"></textarea>
+
+    <button type="submit">Submit Enquiry</button>
+
+  </form>
+
+  <!-- Dynamic Response Output -->
+  <div id="responseBox" class="response-box"></div>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Autocare Services Polokwane. All Rights Reserved.</p>
+</footer>
+
+<script>
+  document.getElementById("enquiryForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let service = document.getElementById("service").value;
+    let message = document.getElementById("message").value.trim();
+
+    let errorBox = document.getElementById("errorBox");
+    let responseBox = document.getElementById("responseBox");
+
+    // Validation
+    let emailRegex = /^[^@\s]+@[^@\s]+\.[^@\s]+$/;
+
+    if (name.length < 2) {
+      errorBox.textContent = "Name must be at least 2 characters.";
+      return;
+    }
+    if (!emailRegex.test(email)) {
+      errorBox.textContent = "Please enter a valid email address.";
+      return;
+    }
+    if (message.length < 10) {
+      errorBox.textContent = "Message must be at least 10 characters.";
+      return;
+    }
+
+    errorBox.textContent = "";
+
+    // Dynamic Response Logic
+    let reply = "";
+
+    if (service === "Diagnostics") {
+      reply = "Diagnostics cost: <strong>R350</strong>. You can book anytime between Monday–Friday.";
+    }
+
+    if (service === "Tyre Replacement") {
+      reply = "Tyre replacement starts from <strong>R650</strong> depending on size. Our team will contact you with exact pricing.";
+    }
+
+    if (service === "Engine Repairs") {
+      reply = "Engine repairs vary depending on the issue. A technician will email you a detailed quote within 24 hours.";
+    }
+
+    if (service === "Routine Servicing") {
+      reply = "Our next available routine service booking slot is <strong>Tuesday, 10:00 AM</strong>.";
+    }
+
+    responseBox.style.display = "block";
+    responseBox.innerHTML = `
+      <h3>Thank you, ${name}!</h3>
+      <p>Your enquiry about <strong>${service}</strong> has been received.</p>
+      <p>${reply}</p>
+      <p>We will also contact you at <strong>${email}</strong> shortly.</p>
+    `;
+
+    // Reset form
+    document.getElementById("enquiryForm").reset();
+  });
+</script>
+
+</body>
+</html>

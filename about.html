@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- SEO -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Autocare Services Polokwane – our mission, vision, history, and professional automotive team offering trustworthy vehicle care.">
+  <meta name="keywords" content="Autocare Services, About Autocare Polokwane, Automotive repair Polokwane, Vehicle servicing team, Car mechanics Polokwane">
+  <meta name="author" content="Dambuza Rikhotso">
+
+  <meta property="og:title" content="About Autocare Services Polokwane">
+  <meta property="og:description" content="Discover our journey, mission and values at Autocare Services Polokwane. Trusted automotive care since 2012.">
+
+  <title>About Us | Autocare Services Polokwane</title>
+
+  <style>
+    /* Reset & Base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #f9f9f9;
+      color: #333;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #1E88E5, #1565C0);
+      color: white;
+      padding: 1rem;
+      text-align: center;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    /* Navigation */
+    nav {
+      background-color: #333;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      padding: 0.5rem;
+    }
+
+    nav a {
+      color: white;
+      padding: 10px 16px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      border-radius: 4px;
+    }
+
+    nav a:hover,
+    .active {
+      background-color: #1E88E5;
+      transform: scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero {
+      background-image: url('images/workshop-banner.jpg');
+      background-size: cover;
+      background-position: center;
+      height: 300px;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      position: relative;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+    }
+
+    .hero h1 {
+      position: relative;
+      font-size: 2.5rem;
+      z-index: 1;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Main Content */
+    main {
+      padding: 30px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .about-img {
+      display: block;
+      margin: 0 auto 20px;
+      max-width: 100%;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .about-img:hover {
+      transform: scale(1.03);
+    }
+
+    /* Accordion Section */
+    .accordion {
+      background: white;
+      margin-bottom: 12px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      overflow: hidden;
+      transition: 0.3s ease;
+    }
+
+    .accordion-header {
+      padding: 15px;
+      background: #1565C0;
+      color: white;
+      font-size: 1.2rem;
+      cursor: pointer;
+    }
+
+    .accordion-content {
+      padding: 15px;
+      display: none;
+      background: #fff;
+      color: #444;
+    }
+
+    /* Check Icon List */
+    ul {
+      list-style: none;
+      margin-top: 10px;
+    }
+
+    ul li {
+      background: url('images/check-icon.png') no-repeat left center;
+      background-size: 20px;
+      padding-left: 30px;
+      margin-bottom: 10px;
+      color: #444;
+    }
+
+    /* Footer */
+    footer {
+      background: linear-gradient(90deg, #1E88E5, #1565C0);
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 30px;
+      box-shadow: 0 -2px 6px rgba(0,0,0,0.2);
+    }
+
+    /* Lightbox */
+    #lightbox {
+      position: fixed;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      background: rgba(0,0,0,0.85);
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      z-index: 999;
+    }
+
+    #lightbox img {
+      width: 70%;
+      border-radius: 10px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      .hero {
+        height: 220px;
+      }
+      .hero h1 {
+        font-size: 1.8rem;
+      }
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero h1 {
+        font-size: 1.4rem;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Autocare Services Polokwane</h1>
+</header>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html" class="active">About</a>
+  <a href="contact.html">Contact</a>
+  <a href="enquiry.html">Enquiry</a>
+</nav>
+
+<section class="hero">
+  <h1>About Our Journey</h1>
+</section>
+
+<main>
+
+  <!-- Image with Lightbox -->
+  <img src="Team.webp" alt="Qualified Autocare Services team working in the workshop" class="about-img" id="teamImg">
+
+  <!-- Accordion Sections -->
+  <div class="accordion">
+    <div class="accordion-header">Our Story</div>
+    <div class="accordion-content">
+      <p>Founded in 2012, <strong>Autocare Services Polokwane</strong> started as a family-owned garage dedicated to honesty and quality workmanship. Over the years, our commitment to delivering reliable and affordable automotive services has helped us grow into a trusted name across the region.</p>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <div class="accordion-header">Our Mission</div>
+    <div class="accordion-content">
+      <p>To provide high-quality, reliable automotive care with professionalism, transparency, and a customer-first approach, ensuring every vehicle receives the attention it deserves.</p>
+    </div>
+  </div>
+
+  <div class="accordion">
+    <div class="accordion-header">Our Vision</div>
+    <div class="accordion-content">
+      <p>To become Polokwane’s most trusted automotive service center, recognised for innovation, customer satisfaction, and cutting-edge diagnostic solutions.</p>
+    </div>
+  </div>
+
+  <h2>Why Choose Us?</h2>
+  <ul>
+    <li>Experienced and certified mechanics</li>
+    <li>Advanced diagnostic tools</li>
+    <li>Transparent and affordable pricing</li>
+    <li>Fast turnaround times</li>
+    <li>Friendly and professional customer support</li>
+  </ul>
+
+</main>
+
+<footer>
+  <p>&copy; 2025 Autocare Services Polokwane. All Rights Reserved.</p>
+</footer>
+
+<!-- Lightbox and Accordion Scripts -->
+<script>
+  // Lightbox for team image
+  const lightbox = document.createElement("div");
+  lightbox.id = "lightbox";
+  document.body.appendChild(lightbox);
+
+  const teamImg = document.getElementById("teamImg");
+
+  teamImg.addEventListener("click", () => {
+    lightbox.style.display = "flex";
+    lightbox.innerHTML = `<img src="${teamImg.src}" alt="Autocare Services Team">`;
+  });
+
+  lightbox.addEventListener("click", () => {
+    lightbox.style.display = "none";
+  });
+
+  // Accordion functionality
+  const accordions = document.querySelectorAll(".accordion-header");
+
+  accordions.forEach(header => {
+    header.addEventListener("click", () => {
+      const content = header.nextElementSibling;
+      content.style.display = content.style.display === "block" ? "none" : "block";
+    });
+  });
+</script>
+
+</body>
+</html>
